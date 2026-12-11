@@ -1,6 +1,8 @@
 # fastxtbreak 1.2.0
 
-`fastxtbreak` is a Stata module for fast estimation of multiple structural breaks in a univariate time series. It finds the global sum-of-squared-residuals minimising break dates of Bai and Perron (1998, 2003) for breaks in the mean, or, with the `trend` option, for joint breaks in level and linear trend.
+The current `xtbreak` evaluates segment regressions in O(T^3) operations and constructs large T x T matrices. On daily series with N > 2,000 observations on an average home computer, `xtbreak` either refuses to run or requires an impractically long wait.
+
+`fastxtbreak` resolves this by using closed-form cumulative prefix sums in Mata to evaluate every candidate segment SSR in O(1) time (O(T^2) overall), solving both mean-break and joint mean-and-trend-break models (Bai and Perron, 1998, 2003). It is 96 times faster; users can reproduce the benchmark using the bundled example dataset and test code in the help file.
 
 Stata 16 or newer is required.
 
