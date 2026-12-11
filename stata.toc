@@ -1,0 +1,4 @@
+v 3
+d fastxtbreak: fast Bai-Perron univariate structural breaks
+d Authors: Matthew Yeung and Aaron Tao, Hong Kong Metropolitan University
+p fastxtbreak Fast O(1) prefix-sum Bai-Perron breaks (version 1.2.0)

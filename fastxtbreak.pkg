@@ -1,0 +1,9 @@
+v 3
+d fastxtbreak. Fast Bai-Perron univariate mean and trend breaks
+d Distribution-Date: 20261211
+d Authors: Matthew Yeung and Aaron Tao
+d School of Open Learning, Hong Kong Metropolitan University
+d Version 1.2.0, with the three review fixes applied
+f fastxtbreak.ado
+f fastxtbreak.sthlp
+f fastxtbreak_example.dta
